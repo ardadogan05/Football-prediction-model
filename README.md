@@ -344,7 +344,8 @@ columns, the last training date and the supported leagues.
 
 This README was written by GPT-5.6 Sol High based on internal dialogue about the
 project's design, experiments and results. The data gathering and extraction code,
-along with the user interface, was also created by GPT-5.6 Sol High.
+along with the original user interface, was also created by GPT-5.6 Sol High.
+The UI was updated in December 2026 by Gemini 4 Carbon.
 
 Data sources: [StatsBomb Open Data](https://github.com/statsbomb/open-data) and
 [football-data.org](https://www.football-data.org/).
